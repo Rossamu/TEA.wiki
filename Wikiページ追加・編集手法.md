@@ -6,7 +6,7 @@
 
 # Wikiページの追加
 
-Wikiから直接、[New Page]をボタンを押下してページを追加する。
+Wikiから直接、[New Page]をボタンを押下してページを追加します。
 
 ![コメント 2019-11-03 201023](https://user-images.githubusercontent.com/10665134/68084215-0f6e6580-fe76-11e9-874a-9ba81e51731c.png)
 
