@@ -1,15 +1,15 @@
-# デザイナー関連メモ
+## デザイナー関連メモ
 柊木さん作成、Google Drive
 [https://drive.google.com/drive/folders/1nBTGGpvDDb0d9ZRYObNgfAnPK-TqgTOh](https://drive.google.com/drive/folders/1nBTGGpvDDb0d9ZRYObNgfAnPK-TqgTOh)
 
-# 議事録
+## 議事録
 Doronさん作成、Google Drive
 [https://drive.google.com/drive/folders/1TIEvBM41uNgpyes_TYDZODSCWYFT7DXg](https://drive.google.com/drive/folders/1TIEvBM41uNgpyes_TYDZODSCWYFT7DXg)
 
-# BGMまとめ
+## BGMまとめ
 Doronさん作成、Google Document
 [https://docs.google.com/document/d/1AtkylTXRoxoKGCjRqeExdAUwAXAsTh_YMZfx5qPtcqA/edit](https://docs.google.com/document/d/1AtkylTXRoxoKGCjRqeExdAUwAXAsTh_YMZfx5qPtcqA/edit)
 
-# コンボ草案
+## コンボ草案
 Doronさん作成、Google Document
 [https://docs.google.com/document/d/119cLGjOFNV1949w76yfnlWW173lwj6YQurDGkTSVi_8/edit](https://docs.google.com/document/d/119cLGjOFNV1949w76yfnlWW173lwj6YQurDGkTSVi_8/edit)
