@@ -1,3 +1,7 @@
+## ゲーム企画書
+作成者不明（ろっさむさん？）、Google drive
+[https://docs.google.com/document/d/1C3inret2enIfrJwFW7pqMFbBgSRS8ARA/edit](https://docs.google.com/document/d/1C3inret2enIfrJwFW7pqMFbBgSRS8ARA/edit)
+
 ## デザイナー関連メモ
 柊木さん作成、Google Drive
 [https://drive.google.com/drive/folders/1nBTGGpvDDb0d9ZRYObNgfAnPK-TqgTOh](https://drive.google.com/drive/folders/1nBTGGpvDDb0d9ZRYObNgfAnPK-TqgTOh)
