@@ -17,3 +17,8 @@ Doronさん作成、Google Document
 ## コンボ草案
 Doronさん作成、Google Document
 [https://docs.google.com/document/d/119cLGjOFNV1949w76yfnlWW173lwj6YQurDGkTSVi_8/edit](https://docs.google.com/document/d/119cLGjOFNV1949w76yfnlWW173lwj6YQurDGkTSVi_8/edit)
+
+## 仕様書
+Doronさん作成、Google drive
+[https://drive.google.com/file/d/1hhFWgm4_AofUTd-39DBUEfifsx6ZiPK-/view]
+(https://drive.google.com/file/d/1hhFWgm4_AofUTd-39DBUEfifsx6ZiPK-/view)
