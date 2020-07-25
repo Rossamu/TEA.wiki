@@ -20,5 +20,4 @@ Doronさん作成、Google Document
 
 ## 仕様書
 Doronさん作成、Google drive
-[https://drive.google.com/file/d/1bv_y2HxEcjym-imyMp7B4qoIfGKiiPFn/view]
-(https://drive.google.com/file/d/1bv_y2HxEcjym-imyMp7B4qoIfGKiiPFn/view)
+[https://drive.google.com/file/d/1bv_y2HxEcjym-imyMp7B4qoIfGKiiPFn/view](https://drive.google.com/file/d/1bv_y2HxEcjym-imyMp7B4qoIfGKiiPFn/view)
