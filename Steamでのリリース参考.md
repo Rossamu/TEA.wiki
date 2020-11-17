@@ -1,1 +1,0 @@
-https://partner.steamgames.com/doc/store/releasing?l=japanese
